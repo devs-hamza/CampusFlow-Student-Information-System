@@ -1,0 +1,15 @@
+CPP001
+Programming Fundamentals
+3
+ICT002
+Introduction to Information Technology
+3
+MTH003
+Calculus and Analytical Geometry
+3
+ENG004
+Functional English
+2
+DSA005
+Data Structures and Algorithms
+4
