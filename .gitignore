@@ -1,0 +1,27 @@
+# Build output
+/build/
+/bin/
+/out/
+
+# Compiled binaries and objects
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+
+# IDE and editor files
+.vscode/
+.idea/
+*.suo
+*.user
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
