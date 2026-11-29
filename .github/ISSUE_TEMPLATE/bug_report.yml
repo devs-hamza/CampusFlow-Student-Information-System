@@ -1,0 +1,52 @@
+name: Bug report
+description: Report a reproducible problem in CampusFlow
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping improve CampusFlow. Please provide enough detail to reproduce the issue."
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the problem clearly.
+      placeholder: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Console application
+        - Browser interface
+        - Build or launcher
+        - Data storage
+        - Documentation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the steps that reproduce the issue.
+      placeholder: "1. Start CampusFlow...\n2. Select...\n3. Observe..."
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include operating system, compiler, and relevant versions.
+      placeholder: "Windows 11, GCC ... "
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error messages or screenshots
+      description: Paste relevant output or attach screenshots.
+    validations:
+      required: false
