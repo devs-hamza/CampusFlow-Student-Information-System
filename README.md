@@ -84,11 +84,12 @@ Generated executables and object files are intentionally not committed. The laun
 
 ### Requirements
 
+**For the supplied Windows launchers:**
 - Windows 10/11.
 - MSYS2 UCRT64 GCC (or another GCC toolchain available in `PATH`).
 - A modern web browser for the browser version.
 
-Install GCC and ensure `g++` is available from Command Prompt. The Windows resource compiler `windres` is optional; the web launcher can build without embedding the icon.
+The `.bat` launchers are Windows-specific. Linux users can build both applications manually with GCC using the commands below. The Windows resource compiler `windres` is optional; the web launcher can build without embedding the icon.
 
 ### Run the browser application
 
@@ -106,14 +107,15 @@ The script compiles `src/server.cpp` and places the executable in `build/`.
 2. The script compiles `src/console/Student_Information_System.cpp`.
 3. The console application starts from the project root and uses the shared `data_storage/` files.
 
-Build manually from the repository root:
+Build manually from the repository root (create `build/` first if it does not exist):
 
 ```bash
+mkdir -p build
 g++ -std=c++11 -O2 src/server.cpp -o build/CampusFlow
 g++ -std=c++11 -O2 src/console/Student_Information_System.cpp -o build/CampusFlowConsole
 ```
 
-On Windows, link the web server with Winsock:
+On Linux, run the browser server with `./build/CampusFlow` and the console application with `./build/CampusFlowConsole`. On Windows, link the web server with Winsock:
 
 ```bash
 g++ -std=c++11 -O2 src/server.cpp -o build/CampusFlow.exe -lws2_32
