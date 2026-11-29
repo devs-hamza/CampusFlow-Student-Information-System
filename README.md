@@ -6,6 +6,8 @@
 
 A C++ student information system with a local browser interface and a separate menu-driven console application.
 
+[![C++ Build](https://github.com/devs-hamza/CampusFlow-Student-Information-System/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/devs-hamza/CampusFlow-Student-Information-System/actions/workflows/build.yml)
+
 [Features](#features) · [Project structure](#project-structure) · [Getting started](#getting-started) · [Data format](#data-storage) · [Limitations](#known-limitations)
 
 </div>
